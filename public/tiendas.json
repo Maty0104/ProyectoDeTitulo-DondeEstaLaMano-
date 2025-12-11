@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "nombre": "Distribuidora Darwin",
+    "direccion": "Av. Pajaritos 2686, Maipú",
+    "lat": -33.50422,
+    "lng": -70.76865,
+    "tipo": "archivo",
+    "archivo": "distribuidora_darwin.json"
+  },
+  {
+    "id": 2,
+    "nombre": "Santa Isabel - Américo Vespucio Nte",
+    "direccion": "Américo Vespucio Nte. 51, Maipú",
+    "lat": -33.485833767161814,
+    "lng": -70.7495852266182,
+    "tipo": "archivo",
+    "archivo": "santa_isabel.json"
+  },
+  {
+    "id": 3,
+    "nombre": "Unimarc - 5 de Abril",
+    "direccion": "Av. 5 de Abril 412, Maipú",
+    "lat": -33.51081,
+    "lng": -70.76211,
+    "tipo": "archivo",
+    "archivo": "unimarc.json"
+  },
+  {
+    "id": 4,
+    "nombre": "Tottus - Plaza de Maipú",
+    "direccion": "Av. Pajaritos 1790, Maipú",
+    "lat": -33.4965,
+    "lng": -70.7605,
+    "tipo": "archivo",
+    "archivo": "tottus_plaza_de_maipu.json"
+  },
+  {
+    "id": 5,
+    "nombre": "Acuenta - Ciudad Satélite",
+    "direccion": "Ciudad Satélite - Cmo. a Melipilla 18500, Maipú",
+    "lat": -33.55390487991292,
+    "lng": -70.7945483911621,
+    "tipo": "acuenta"
+  },
+  {
+    "id": 6,
+    "nombre": "Panadería San Manuel",
+    "direccion": "Avda, Nueva San Martín 681, Maipú",
+    "lat": -33.525031217423454,
+    "lng": -70.76510386814343,
+    "tipo": "archivo",
+    "archivo": "panaderia_san_manuel.json"
+  },
+  {
+    "id": 7,
+    "nombre": "Supermercado El Sol",
+    "direccion": "Av. 5 de Abril 131, Maipú",
+    "lat": -33.5097,
+    "lng": -70.7589,
+    "tipo": "archivo",
+    "archivo": "supermercado_el_sol.json"
+  },
+  {
+    "id": 8,
+    "nombre": "Donde la noni",
+    "direccion": "Av. Pajaritos 4500, Maipú",
+    "lat": -33.5222,
+    "lng": -70.7876,
+    "tipo": "archivo",
+    "archivo": "donde_la_noni.json"
+  },
+  {
+    "id": 9,
+    "nombre": "Central Mayorista - Maipú",
+    "direccion": "Camino a Melipilla 18300, Maipú",
+    "lat": -33.55219633626375,
+    "lng": -70.7918946027114,
+    "tipo": "centralmayorista"
+  },
+  {
+    "id": 10,
+    "nombre": "Minimarket El Esfuerzo",
+    "direccion": "Monumento 1871, Maipú",
+    "lat": -33.51913,
+    "lng": -70.76483,
+    "tipo": "archivo",
+    "archivo": "minimarket_el_esfuerzo.json"
+  },
+  {
+    "id": 11,
+    "nombre": "Panadería La Espiga de Oro",
+    "direccion": "Av. 5 de Abril 301, Maipú",
+    "lat": -33.5103,
+    "lng": -70.7607,
+    "tipo": "archivo",
+    "archivo": "Panadería_la_espiga_de_oro.json"
+  },
+  {
+    "id": 12,
+    "nombre": "Acuenta - Camino a Rinconada",
+    "direccion": "Camino a Rinconada 2515, Maipú",
+    "lat": -33.504648091020215,
+    "lng": -70.78987434520495,
+    "tipo": "acuenta"
+  },
+  {
+    "id": 13,
+    "nombre": "Minimarket Donde Lucho",
+    "direccion": "Chacabuco 336, Maipú",
+    "lat": -33.5104,
+    "lng": -70.7538,
+    "tipo": "archivo",
+    "archivo": "minimarket_donde_lucho.json"
+  },
+  {
+    "id": 14,
+    "nombre": "Santa Isabel - Av. Central",
+    "direccion": "Av. Los Pajaritos 4909, 9291601 Maipú",
+    "lat": -33.47670449040636,
+    "lng": -70.74119416715912,
+    "tipo": "archivo",
+    "archivo": "santa_isabel.json"
+  },
+  {
+    "id": 15,
+    "nombre": "Acuenta - Avenida Sur",
+    "direccion": "Av. Sur 411, Maipú",
+    "lat": -33.52060976262548,
+    "lng": -70.76259724932262,
+    "tipo": "acuenta"
+  },
+  {
+    "id": 16,
+    "nombre": "Central Mayorista - Maipú",
+    "direccion": "Dos Nte. 1373, Maipú",
+    "lat": -33.50139126528266,
+    "lng": -70.74040087312461,
+    "tipo": "centralmayorista"
+  },
+  {
+    "id": 17,
+    "nombre": "Central Mayorista - Cerillos",
+    "direccion": "Av. Américo Vespucio 1601, 9201027 Cerrillos",
+    "lat": -33.50660730980485,
+    "lng": -70.72692301791348,
+    "tipo": "centralmayorista"
+  },
+  {
+    "id": 18,
+    "nombre": "Santa Isabel - Av. Pajaritos",
+    "direccion": "Av. Los Pajaritos 1948, 9273353 Maipú",
+    "lat": -33.50775228409635,
+    "lng": -70.75760731907448,
+    "tipo": "archivo",
+    "archivo": "santa_isabel.json"
+  },
+  {
+    "id": 19,
+    "nombre": "Santa Isabel - Av. El Rosal",
+    "direccion": "Av. El Rosal 3999, 9300708 Pudahuel, Maipú",
+    "lat": -33.4904999421844,
+    "lng": -70.77737391813882,
+    "tipo": "archivo",
+    "archivo": "santa_isabel.json"
+  },
+  {
+    "id": 20,
+    "nombre": "Santa Isabel - Av. 3 Pte.",
+    "direccion": "Av. 3 Pte. 2600, 9275900 Maipú, ",
+    "lat": -33.503057862943336,
+    "lng": -70.7797214614587,
+    "tipo": "archivo",
+    "archivo": "santa_isabel.json"
+  }
+]
